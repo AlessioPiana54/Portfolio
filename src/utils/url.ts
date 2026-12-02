@@ -6,7 +6,7 @@ export function url(path = ''): string {
   return `${base}/${clean}`;
 }
 
-// Pagina di dettaglio di un progetto: projectUrl('soup') -> '/Portfolio/projects/soup/'
+// Pagina di dettaglio di un progetto: projectUrl('soup-studio') -> '/Portfolio/projects/soup-studio/'
 export function projectUrl(id: string): string {
   return url(`projects/${id}/`);
 }

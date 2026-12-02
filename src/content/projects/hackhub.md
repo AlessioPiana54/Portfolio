@@ -2,8 +2,8 @@
 title: HackHub
 category: Full stack
 year: 2026
-order: 3
-featured: true
+order: 4
+featured: false
 summary: A platform to run hackathons end to end — teams, submissions, judges and a final leaderboard.
 role: Full development — first phase in a team, deployment & infrastructure solo
 stack: [Spring Boot, Angular, PostgreSQL, JWT, Docker, Kubernetes]

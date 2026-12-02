@@ -72,6 +72,21 @@ a.card:hover {
   opacity: 0.85;
 }
 
+.card__status {
+  position: absolute;
+  top: 1rem;
+  left: 1.1rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent-core) 55%, transparent);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--heading);
+}
+
 .card__body {
   padding: 3.5rem 1.3rem 1.3rem;
   background: linear-gradient(to top, var(--card-scrim) 35%, transparent);

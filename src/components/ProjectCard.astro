@@ -7,7 +7,7 @@ interface Props {
   headingLevel?: 'h2' | 'h3';
 }
 const { project, headingLevel: Heading = 'h3' } = Astro.props;
-const { title, category, year, coverSize, coverPosition } = project.data;
+const { title, category, year, status, coverSize, coverPosition } = project.data;
 
 // La copertina è uno sfondo CSS (vedi getCoverUrl): la passiamo come variabile.
 const style = `--cover:url("${await getCoverUrl(project)}");--cover-size:${coverSize};--cover-position:${coverPosition}`;
@@ -16,6 +16,7 @@ const style = `--cover:url("${await getCoverUrl(project)}");--cover-size:${cover
 <a class="card" href={projectUrl(project.id)} style={style}>
   <div class="card__art" aria-hidden="true"></div>
   <div class="card__moon" aria-hidden="true"></div>
+  {status && <span class="card__status">{status}</span>}
   <div class="card__body">
     <Heading class="card__title">{title}</Heading>
     <p class="card__meta">{category} &middot; {year}</p>

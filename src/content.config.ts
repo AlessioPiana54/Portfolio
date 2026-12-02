@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 // Ogni progetto è un file Markdown in src/content/projects/.
-// Il nome del file diventa l'URL: soup.md -> /projects/soup/
+// Il nome del file diventa l'URL: soup-studio.md -> /projects/soup-studio/
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
   schema: ({ image }) =>
@@ -19,6 +19,8 @@ const projects = defineCollection({
       // Inquadratura dell'immagine nella card (valori CSS di background-size / -position).
       coverSize: z.string().default('cover'),
       coverPosition: z.string().default('center'),
+      // Etichetta di stato opzionale (es. 'In progress'), mostrata su card e pagina.
+      status: z.string().optional(),
       // In evidenza nella home.
       featured: z.boolean().default(false),
       // Il mio ruolo nel progetto (utile per i lavori di gruppo o i fork).

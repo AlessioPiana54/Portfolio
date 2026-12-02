@@ -26,7 +26,7 @@ interface Props {
 }
 
 const { project, prev, next } = Astro.props;
-const { title, category, year, summary, cover, coverAlt, gallery, role, stack, links } = project.data;
+const { title, category, year, status, summary, cover, coverAlt, gallery, role, stack, links } = project.data;
 const { Content } = await render(project);
 ---
 
@@ -36,7 +36,7 @@ const { Content } = await render(project);
 
     <header class="project__header">
       <h1 class="project__title">{title}</h1>
-      <p class="project__meta">{category} &middot; {year}</p>
+      <p class="project__meta">{category} &middot; {year}{status && <> &middot; {status}</>}</p>
       <p class="project__summary">{summary}</p>
 
       {

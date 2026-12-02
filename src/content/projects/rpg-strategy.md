@@ -2,8 +2,8 @@
 title: Tactical RPG
 category: Game
 year: 2026
-order: 2
-featured: true
+order: 5
+featured: false
 summary: A turn-based tactics game on a grid — warriors, mages and archers against an AI that hunts you down.
 role: Solo project
 stack: [Java 25, JavaFX, JAXB, Gradle, JUnit 5]
